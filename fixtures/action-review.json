@@ -1,0 +1,9 @@
+[
+  {"video":"nsprx","start_ms":12357000,"end_ms":12373000,"map":"Abyss","round":3},
+  {"video":"prxg2","start_ms":954000,"end_ms":975000,"map":"Split","round":9},
+  {"video":"prxg2","start_ms":5773000,"end_ms":5793000,"map":"Haven","round":22},
+  {"video":"prxg2","start_ms":7089000,"end_ms":7108000,"map":"Lotus","round":8},
+  {"video":"prxg2","start_ms":874000,"end_ms":891000,"map":"Split","round":8},
+  {"video":"nsprx","start_ms":6201000,"end_ms":6221000,"map":"Corrode","round":3},
+  {"video":"nsprx","start_ms":9571000,"end_ms":9591000,"map":"Split","round":1}
+]

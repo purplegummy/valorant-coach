@@ -1,0 +1,9 @@
+[
+  {"video":"mine2","start_ms":31000,"end_ms":42500,"side":"attack","score":[4,2]},
+  {"video":"silver","start_ms":27400,"end_ms":31000,"side":"attack","score":[2,2]},
+  {"video":"silver","start_ms":66000,"end_ms":71200,"side":"attack","score":[5,2]},
+  {"video":"mine1","start_ms":6000,"end_ms":72300,"side":"defense","score":[5,6]},
+  {"video":"pro2","start_ms":109000,"end_ms":142000,"side":"attack","score":[1,0]},
+  {"video":"pro2","start_ms":276000,"end_ms":284000,"side":"attack","score":[2,0]},
+  {"video":"pro1","start_ms":157000,"end_ms":166500,"side":"defense","score":[1,0]}
+]

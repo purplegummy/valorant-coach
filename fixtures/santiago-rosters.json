@@ -1,0 +1,87 @@
+{
+  "nrgprx": {
+    "Pearl": {
+      "attack": ["Killjoy", "Waylay", "Tejo", "Sova", "Astra"],
+      "defense": ["Sova", "Astra", "Yoru", "Vyse", "Neon"],
+      "first_half_attack": "NRG",
+      "first_half_defense": "PRX",
+      "map_order": 1,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626550/nrg-vs-paper-rex-valorant-masters-santiago-2026-lbf/?game=254401"
+    },
+    "Split": {
+      "attack": ["Yoru", "Viper", "Fade", "Raze", "Omen"],
+      "defense": ["Viper", "Neon", "Omen", "Skye", "Vyse"],
+      "first_half_attack": "PRX",
+      "first_half_defense": "NRG",
+      "map_order": 2,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626550/nrg-vs-paper-rex-valorant-masters-santiago-2026-lbf/?game=254402"
+    },
+    "Corrode": {
+      "attack": ["Viper", "Omen", "Waylay", "Sova", "Skye"],
+      "defense": ["Vyse", "Viper", "Fade", "Omen", "Waylay"],
+      "first_half_attack": "NRG",
+      "first_half_defense": "PRX",
+      "map_order": 3,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626550/nrg-vs-paper-rex-valorant-masters-santiago-2026-lbf/?game=254403"
+    },
+    "Breeze": {
+      "attack": ["Omen", "Yoru", "Viper", "Sova", "Jett"],
+      "defense": ["Viper", "Yoru", "Omen", "Sova", "Jett"],
+      "first_half_attack": "PRX",
+      "first_half_defense": "NRG",
+      "map_order": 4,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626550/nrg-vs-paper-rex-valorant-masters-santiago-2026-lbf/?game=254404"
+    }
+  },
+  "santiago6": {
+    "Bind": {
+      "attack": ["Viper", "Brimstone", "Fade", "Raze", "Yoru"],
+      "defense": ["Neon", "Fade", "Brimstone", "Yoru", "Viper"],
+      "first_half_attack": "NRG",
+      "first_half_defense": "NS",
+      "map_order": 1,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626543/nongshim-redforce-vs-tbd-valorant-masters-santiago-2026-ubf"
+    },
+    "Abyss": {
+      "attack": ["Waylay", "Sova", "Omen", "Yoru", "Cypher"],
+      "defense": ["Viper", "Sova", "Tejo", "Omen", "Waylay"],
+      "first_half_attack": "NS",
+      "first_half_defense": "NRG",
+      "map_order": 2,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626543/nongshim-redforce-vs-tbd-valorant-masters-santiago-2026-ubf"
+    },
+    "Haven": {
+      "attack": ["Chamber", "Phoenix", "Omen", "Yoru", "Fade"],
+      "defense": ["Phoenix", "Astra", "Fade", "Yoru", "Chamber"],
+      "first_half_attack": "PRX",
+      "first_half_defense": "G2",
+      "map_order": 1,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626549/paper-rex-vs-g2-esports-valorant-masters-santiago-2026-lr3/?game=254398"
+    },
+    "Breeze": {
+      "attack": ["Sova", "Neon", "Astra", "Viper", "Yoru"],
+      "defense": ["Jett", "Yoru", "Sova", "Omen", "Viper"],
+      "first_half_attack": "G2",
+      "first_half_defense": "PRX",
+      "map_order": 2,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626549/paper-rex-vs-g2-esports-valorant-masters-santiago-2026-lr3/?game=254399"
+    },
+    "Corrode": {
+      "attack": ["Neon", "Vyse", "Yoru", "Fade", "Astra"],
+      "defense": ["Waylay", "Vyse", "Omen", "Viper", "Fade"],
+      "first_half_attack": "G2",
+      "first_half_defense": "PRX",
+      "map_order": 3,
+      "patch": "12.03",
+      "source_url": "https://www.vlr.gg/626549/paper-rex-vs-g2-esports-valorant-masters-santiago-2026-lr3/?game=254400"
+    }
+  }
+}

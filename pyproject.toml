@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valorant-coach"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["opencv-python-headless>=4.10,<5", "numpy>=1.26", "streamlit>=1.41,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9"]
+training = ["xgboost>=3,<4"]
+
+[project.scripts]
+coach = "valorant_coach.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = [".venv*", "data", "pytest-cache-files-*"]
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP"]

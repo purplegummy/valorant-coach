@@ -1,0 +1,20 @@
+[
+  ["silver",15000,{"left":"0","right":"2","health":"100","armor":"50"}],
+  ["silver",21000,{"clock":"116","left":"1","right":"2"}],
+  ["silver",30000,{"health":"83","armor":"15"}],
+  ["silver",39000,{"left":"3","clock":"111"}],
+  ["silver",56000,{"left":"5","clock":"133"}],
+  ["silver",62000,{"clock":"107","health":"88","armor":"23"}],
+  ["silver",76000,{"left":"6","clock":"110"}],
+  ["silver",84000,{"clock":"050"}],
+  ["silver",110000,{"left":"7","clock":"044"}],
+  ["silver",140000,{"clock":"124","left":"8","right":"4","armor":"25"}],
+  ["silver",170000,{"clock":"026","right":"9","armor":"4"}],
+  ["silver",187000,{"clock":"029","left":"10","right":"11"}],
+  ["silver",195000,{"health":"79","armor":"6"}],
+  ["silver",155000,{"right":"6"}],
+  ["pro2",17000,{"clock":"128","left":"0","right":"0","armor":"25"}],
+  ["pro2",59000,{"health":"91"}],
+  ["pro2",713000,{"clock":"124","left":"4","right":"3"}],
+  ["pro2",1515000,{"left":"9","right":"5"}]
+]

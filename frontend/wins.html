@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roundview · Win probability</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/wins.css"><script defer src="/wins.js"></script></head>
+<body>
+<header class="masthead"><div class="wrap row">
+<div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 14V4h11M19 28h11V18M2 20v8h8M22 4h8v8"/><path d="M12 9v14l11-7Z" stroke="none" fill="currentColor"/></svg>Roundview</div>
+<span class="section">Win probability</span>
+<nav><span class="tag">Experimental</span></nav></div></header>
+<main class="wrap"><p id="notice" role="status">Loading round estimates…</p>
+<article id="board" hidden>
+<div class="heading row"><div><div id="event" class="tags"></div><h1 id="title"></h1></div>
+<div class="row navigation"><select id="round" aria-label="Choose a round"></select>
+<button id="back" class="outline" aria-label="Previous round">←</button><button id="forward" class="primary">Next →</button></div></div>
+<section class="deck">
+<div class="stage"><video id="replay" muted playsinline controls preload="auto" aria-label="Tournament footage"></video>
+<aside><div class="eyebrow">Attack win estimate</div><div id="chance">—</div>
+<div class="split"><div id="fill"></div></div>
+<div class="row labels"><span id="attack"></span><span id="defense"></span></div>
+<dl><dt>Players alive</dt><dd id="alive"></dd><dt>Round HUD</dt><dd id="phase"></dd><dt>Supporting rounds</dt><dd id="support"></dd></dl>
+<p id="status"></p></aside></div>
+<div class="trend"><div class="row"><h2>Attack over time</h2><span id="time"></span></div>
+<div class="plot"><div class="axis"><span>100%</span><span>50%</span><span>0%</span></div>
+<svg id="chart" viewBox="0 0 1000 108" preserveAspectRatio="none" aria-label="Attack win estimate timeline"></svg>
+<input type="range" id="scrub" value="0" min="0" step="0.05" aria-label="Seek in replay"></div>
+<div id="ticks"></div></div>
+</section>
+<div class="explain"><p id="training"></p><p>Uses the difference in players alive and whether the spike is planted. Gaps mean insufficient evidence. A drop alone cannot identify a mistake.</p></div>
+</article></main></body></html>

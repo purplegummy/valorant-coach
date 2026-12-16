@@ -1,0 +1,36 @@
+{
+  "prxg2": {
+    "Split": {
+      "attack": ["Omen", "Yoru", "Viper", "Raze", "Fade"],
+      "defense": ["Neon", "Viper", "Omen", "Skye", "Chamber"],
+      "at_ms": 466000
+    },
+    "Haven": {
+      "attack": ["Astra", "Yoru", "Chamber", "Phoenix", "Fade"],
+      "defense": ["Neon", "Yoru", "Omen", "Fade", "Chamber"],
+      "at_ms": 3010000
+    },
+    "Lotus": {
+      "attack": ["Raze", "Viper", "Omen", "Skye", "Vyse"],
+      "defense": ["Omen", "Yoru", "Vyse", "Raze", "Fade"],
+      "at_ms": 6457000
+    }
+  },
+  "nsprx": {
+    "Corrode": {
+      "attack": ["Neon", "Fade", "Omen", "Yoru", "Viper"],
+      "defense": ["Fade", "Waylay", "Vyse", "Viper", "Omen"],
+      "at_ms": 5958000
+    },
+    "Split": {
+      "attack": ["Fade", "Yoru", "Viper", "Omen", "Raze"],
+      "defense": ["Neon", "Fade", "Omen", "Yoru", "Viper"],
+      "at_ms": 9872000
+    },
+    "Abyss": {
+      "attack": ["Sova", "Yoru", "Vyse", "Waylay", "Omen"],
+      "defense": ["Waylay", "Sova", "Omen", "Yoru", "Cypher"],
+      "at_ms": 12343000
+    }
+  }
+}

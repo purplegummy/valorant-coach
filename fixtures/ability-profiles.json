@@ -1,0 +1,182 @@
+{
+  "Astra": [
+    {"name": "Gravity Well", "type": "displacement", "charges": 1},
+    {"name": "Nova Pulse", "type": "stun", "charges": 1},
+    {"name": "Nebula", "type": "smoke", "charges": 2},
+    {"name": "Cosmic Divide", "type": "ultimate", "charges": 1}
+  ],
+  "Chamber": [
+    {"name": "Trademark", "type": "trap", "charges": 1},
+    {"name": "Headhunter", "type": "damage", "charges": null},
+    {"name": "Rendezvous", "type": "mobility", "charges": 1},
+    {"name": "Tour De Force", "type": "ultimate", "charges": 1}
+  ],
+  "Cypher": [
+    {"name": "Trapwire", "type": "trap", "charges": 2},
+    {"name": "Cyber Cage", "type": "smoke", "charges": 2},
+    {"name": "Spycam", "type": "recon", "charges": 1},
+    {"name": "Neural Theft", "type": "ultimate", "charges": 1}
+  ],
+  "Fade": [
+    {"name": "Prowler", "type": "blind", "charges": 2},
+    {"name": "Seize", "type": "tether", "charges": 1},
+    {"name": "Haunt", "type": "recon", "charges": 1},
+    {"name": "Nightfall", "type": "ultimate", "charges": 1}
+  ],
+  "Neon": [
+    {"name": "Fast Lane", "type": "wall", "charges": 1},
+    {"name": "Relay Bolt", "type": "stun", "charges": 1},
+    {"name": "High Gear", "type": "mobility", "charges": null},
+    {"name": "Overdrive", "type": "ultimate", "charges": 1}
+  ],
+  "Omen": [
+    {"name": "Shrouded Step", "type": "mobility", "charges": 2},
+    {"name": "Paranoia", "type": "blind", "charges": 1},
+    {"name": "Dark Cover", "type": "smoke", "charges": 2},
+    {"name": "From the Shadows", "type": "ultimate", "charges": 1}
+  ],
+  "Phoenix": [
+    {"name": "Blaze", "type": "wall", "charges": 1},
+    {"name": "Hot Hands", "type": "damage", "charges": 1},
+    {"name": "Curveball", "type": "blind", "charges": 2},
+    {"name": "Run it Back", "type": "ultimate", "charges": 1}
+  ],
+  "Raze": [
+    {"name": "Boom Bot", "type": "recon", "charges": 1},
+    {"name": "Blast Pack", "type": "mobility", "charges": 2},
+    {"name": "Paint Shells", "type": "damage", "charges": 1},
+    {"name": "Showstopper", "type": "ultimate", "charges": 1}
+  ],
+  "Skye": [
+    {"name": "Regrowth", "type": "heal", "charges": null},
+    {"name": "Trailblazer", "type": "recon", "charges": 1},
+    {"name": "Guiding Light", "type": "blind", "charges": 2},
+    {"name": "Seekers", "type": "ultimate", "charges": 1}
+  ],
+  "Sova": [
+    {"name": "Owl Drone", "type": "recon", "charges": 1},
+    {"name": "Shock Bolt", "type": "damage", "charges": 2},
+    {"name": "Recon Bolt", "type": "recon", "charges": 1},
+    {"name": "Hunter's Fury", "type": "ultimate", "charges": 1}
+  ],
+  "Viper": [
+    {"name": "Snake Bite", "type": "damage", "charges": 1},
+    {"name": "Poison Cloud", "type": "smoke", "charges": null},
+    {"name": "Toxic Screen", "type": "wall", "charges": null},
+    {"name": "Viper's Pit", "type": "ultimate", "charges": 1}
+  ],
+  "Vyse": [
+    {"name": "Razorvine", "type": "slow", "charges": 2},
+    {"name": "Shear", "type": "wall", "charges": 1},
+    {"name": "Arc Rose", "type": "blind", "charges": 1},
+    {"name": "Steel Garden", "type": "ultimate", "charges": 1}
+  ],
+  "Waylay": [
+    {"name": "Saturate", "type": "slow", "charges": 1},
+    {"name": "Lightspeed", "type": "mobility", "charges": 1},
+    {"name": "Refract", "type": "mobility", "charges": 1},
+    {"name": "Convergent Paths", "type": "ultimate", "charges": 1}
+  ],
+  "Yoru": [
+    {"name": "Fakeout", "type": "decoy", "charges": 1},
+    {"name": "Blindside", "type": "blind", "charges": 1},
+    {"name": "Gatecrash", "type": "mobility", "charges": 2},
+    {"name": "Dimensional Drift", "type": "ultimate", "charges": 1}
+  ],
+  "Breach": [
+    {"name": "Aftershock", "type": "damage", "charges": 1},
+    {"name": "Flashpoint", "type": "blind", "charges": 2},
+    {"name": "Fault Line", "type": "stun", "charges": 1},
+    {"name": "Rolling Thunder", "type": "ultimate", "charges": 1}
+  ],
+  "Brimstone": [
+    {"name": "Stim Beacon", "type": "buff", "charges": 1},
+    {"name": "Incendiary", "type": "damage", "charges": 1},
+    {"name": "Sky Smoke", "type": "smoke", "charges": 3},
+    {"name": "Orbital Strike", "type": "ultimate", "charges": 1}
+  ],
+  "Clove": [
+    {"name": "Pick-me-up", "type": "buff", "charges": 1},
+    {"name": "Meddle", "type": "decay", "charges": 1},
+    {"name": "Ruse", "type": "smoke", "charges": 2},
+    {"name": "Not Dead Yet", "type": "ultimate", "charges": 1}
+  ],
+  "Deadlock": [
+    {"name": "Barrier Mesh", "type": "wall", "charges": 1},
+    {"name": "Sonic Sensor", "type": "trap", "charges": 2},
+    {"name": "GravNet", "type": "slow", "charges": 1},
+    {"name": "Annihilation", "type": "ultimate", "charges": 1}
+  ],
+  "Gekko": [
+    {"name": "Mosh Pit", "type": "damage", "charges": 1},
+    {"name": "Wingman", "type": "stun", "charges": 1},
+    {"name": "Dizzy", "type": "blind", "charges": 1},
+    {"name": "Thrash", "type": "ultimate", "charges": 1}
+  ],
+  "Harbor": [
+    {"name": "Storm Surge", "type": "blind", "charges": 1},
+    {"name": "High Tide", "type": "wall", "charges": 1},
+    {"name": "Cove", "type": "smoke", "charges": 1},
+    {"name": "Reckoning", "type": "ultimate", "charges": 1}
+  ],
+  "Hush": [
+    {"name": "Flow", "type": "mobility", "charges": 1},
+    {"name": "Flashbulb", "type": "blind", "charges": 1},
+    {"name": "Displacement", "type": "displacement", "charges": 1},
+    {"name": "Suspension", "type": "ultimate", "charges": 1}
+  ],
+  "Iso": [
+    {"name": "Contingency", "type": "wall", "charges": 1},
+    {"name": "Undercut", "type": "vulnerable", "charges": 1},
+    {"name": "Double Tap", "type": "shield", "charges": 1},
+    {"name": "Kill Contract", "type": "ultimate", "charges": 1}
+  ],
+  "Jett": [
+    {"name": "Cloudburst", "type": "smoke", "charges": 2},
+    {"name": "Updraft", "type": "mobility", "charges": 1},
+    {"name": "Tailwind", "type": "mobility", "charges": 1},
+    {"name": "Blade Storm", "type": "ultimate", "charges": 1}
+  ],
+  "KAY/O": [
+    {"name": "FRAG/ment", "type": "damage", "charges": 1},
+    {"name": "FLASH/drive", "type": "blind", "charges": 2},
+    {"name": "ZERO/point", "type": "recon", "charges": 1},
+    {"name": "NULL/cmd", "type": "ultimate", "charges": 1}
+  ],
+  "Killjoy": [
+    {"name": "Nanoswarm", "type": "damage", "charges": 2},
+    {"name": "Alarmbot", "type": "trap", "charges": 1},
+    {"name": "Turret", "type": "recon", "charges": 1},
+    {"name": "Lockdown", "type": "ultimate", "charges": 1}
+  ],
+  "Miks": [
+    {"name": "M-pulse", "type": "stun", "charges": 2},
+    {"name": "Harmonize", "type": "buff", "charges": 1},
+    {"name": "Waveform", "type": "smoke", "charges": 2},
+    {"name": "Bassquake", "type": "ultimate", "charges": 1}
+  ],
+  "Reyna": [
+    {"name": "Leer", "type": "blind", "charges": 2},
+    {"name": "Devour", "type": "heal", "charges": null},
+    {"name": "Dismiss", "type": "mobility", "charges": null},
+    {"name": "Empress", "type": "ultimate", "charges": 1}
+  ],
+  "Sage": [
+    {"name": "Barrier Orb", "type": "wall", "charges": 1},
+    {"name": "Slow Orb", "type": "slow", "charges": 2},
+    {"name": "Healing Orb", "type": "heal", "charges": 1},
+    {"name": "Resurrection", "type": "ultimate", "charges": 1}
+  ],
+  "Tejo": [
+    {"name": "Stealth Drone", "type": "recon", "charges": 1},
+    {"name": "Special Delivery", "type": "stun", "charges": 1},
+    {"name": "Guided Salvo", "type": "damage", "charges": 2},
+    {"name": "Armageddon", "type": "ultimate", "charges": 1}
+  ],
+  "Veto": [
+    {"name": "Crosscut", "type": "mobility", "charges": 2},
+    {"name": "Chokehold", "type": "trap", "charges": 1},
+    {"name": "Interceptor", "type": "defense", "charges": 1},
+    {"name": "Evolution", "type": "ultimate", "charges": 1}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "digit_calibration": "extra-digits.json",
+  "digit_media": {"prxg2":"data/pro/z_aPp2s4d_o.mp4", "nsprx":"data/pro/PrISVQoOv6E.mp4"},
+  "sites": ["A site vicinity", "B site vicinity", "C site vicinity"],
+  "ability_profiles": "ability-profiles.json",
+  "recordings": {
+    "santiago5": {"layout":"pre-12.05","evidence":"Santiago playoffs, March 10, 2026"},
+    "santiago4": {"layout":"pre-12.05","evidence":"Santiago playoffs, March 9, 2026"},
+    "santiago3": {"layout":"pre-12.05","evidence":"Santiago playoffs, March 8, 2026"},
+    "nrgprx": {"layout":"pre-12.05","evidence":"Santiago lower final, patch 12.03"},
+    "santiago6": {"layout":"pre-12.05","evidence":"Santiago playoffs day 6, patch 12.03"},
+    "nsprx": {"layout": "pre-12.05", "evidence": "Santiago, Yoru two-cell Blindside bar at 12164000 ms"},
+    "prxg2": {"layout": "12.05-or-later", "evidence": "Shanghai, Yoru one-cell Blindside bar at 3054000 ms"}
+  },
+  "layouts": {
+    "pre-12.05": {"Yoru": {"Blindside": 2}},
+    "12.05-or-later": {"Yoru": {"Blindside": 1}}
+  },
+  "ammo": {
+    "prxg2": [
+      [100000, "6"],
+      [134800, "7"],
+      [400000, "18"],
+      [610000, "30"],
+      [871000, "25"],
+      [880000, "19"],
+      [882000, "4"]
+    ]
+  }
+}

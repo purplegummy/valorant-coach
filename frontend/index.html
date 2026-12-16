@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101214">
+  <title>Roundview · Clip review</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/review.js"></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4q0-2 2-1l13 8q1 .9 0 2L8 21q-2 1-2-1Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+    <symbol id="repeat" viewBox="0 0 24 24"><path d="m15 2 4 4-4 4M19 6H8a5 5 0 0 0-5 5v1m6 10-4-4 4-4m-4 4h11a5 5 0 0 0 5-5v-1"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 .7 6"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="queue-icon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h9M3 19h9"/><path d="m16 11 5 4.5-5 4.5Z"/></symbol>
+    <symbol id="keys" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 9h.1M9.6 9h.1m4.5 0h.1M19 9h.1M5 12.5h.1M9.6 12.5h.1m4.5 0h.1M19 12.5h.1M8 16h8"/></symbol>
+    <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3V9Zm13 1 5 5m0-5-5 5"/></symbol>
+    <symbol id="audible" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3V9Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3m0 18v-6h6m-18 0h6v6"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="player" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap row">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 14V4h11M19 28h11V18M2 20v8h8M22 4h8v8"/>
+          <path d="M12 9v14l11-7Z" stroke="none" fill="currentColor"/>
+        </svg>
+        Roundview
+      </div>
+      <span class="section">Clip review</span>
+      <nav class="row" aria-label="Session">
+        <button class="icon" id="shortcuts" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">
+          <svg aria-hidden="true"><use href="#keys"/></svg>
+        </button>
+        <select id="event-filter" hidden aria-label="Filter opportunities"></select>
+        <button class="outline" id="show-queue" disabled>
+          <svg aria-hidden="true"><use href="#queue-icon"/></svg> Queue
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="notice" role="status">Opening local clips…</p>
+    <article id="review" hidden>
+      <div class="heading row">
+        <div class="subject">
+          <div class="tags row">
+            <svg aria-hidden="true"><use href="#pin"/></svg><span id="map"></span>
+            <svg aria-hidden="true"><use href="#player"/></svg><span id="agent"></span>
+          </div>
+          <h1 id="title" aria-live="polite"></h1>
+        </div>
+        <div class="row navigation">
+          <span class="counter"><strong id="number"></strong> / <span id="total"></span></span>
+          <button id="back" class="outline" aria-label="Previous pair" title="Previous pair (←)">
+            <svg aria-hidden="true"><use href="#prev"/></svg>
+          </button>
+          <button id="forward" class="primary" title="Next pair (→)">Next
+            <svg aria-hidden="true"><use href="#next"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <section class="deck" aria-label="Paired video player">
+        <div id="players">
+          <div class="pov" id="query">
+            <div class="caption row">
+              <span class="tag">Player</span>
+              <span class="name"></span>
+              <span class="source" title="Moment in original recording"><svg aria-hidden="true"><use href="#clock"/></svg><time></time></span>
+              <button class="sound icon" aria-label="Player audio" title="Toggle player audio" aria-pressed="false"><svg aria-hidden="true"><use href="#muted"/></svg></button>
+            </div>
+            <div class="screen"></div>
+            <div class="event-change" hidden></div>
+          </div>
+          <div class="pov" id="match">
+            <div class="caption row">
+              <span class="tag">Pro</span>
+              <span class="name"></span>
+              <span class="source" title="Moment in original recording"><svg aria-hidden="true"><use href="#clock"/></svg><time></time></span>
+              <button class="sound icon" aria-label="Pro audio" title="Toggle pro audio" aria-pressed="false"><svg aria-hidden="true"><use href="#muted"/></svg></button>
+            </div>
+            <div class="screen"></div>
+            <div class="event-change" hidden></div>
+          </div>
+        </div>
+        <div class="transport row">
+          <button class="icon" id="toggle" aria-label="Play both" title="Play both (Space)"><svg aria-hidden="true"><use href="#play"/></svg></button>
+          <button class="icon" id="restart" aria-label="Replay both" title="Replay both (R)"><svg aria-hidden="true"><use href="#replay"/></svg></button>
+          <output id="clock-readout">0:00.0</output>
+          <div class="timeline">
+            <input type="range" id="seek" aria-label="Seek both clips" min="0" max="4" value="0" step=".01">
+            <button id="moment" title="Jump to the comparison moment (M)" aria-label="Jump to the comparison moment"></button>
+          </div>
+          <span id="duration">–:––</span>
+          <select id="speed" aria-label="Playback speed" title="Playback speed">
+            <option value=".25">0.25×</option>
+            <option value=".5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2×</option>
+          </select>
+          <button class="icon" id="loop" aria-label="Loop clips" title="Loop clips (L)" aria-pressed="true"><svg aria-hidden="true"><use href="#repeat"/></svg></button>
+          <button class="icon" id="fullscreen" aria-label="Fullscreen" title="Fullscreen (F)"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+        </div>
+        <p id="status" role="status" hidden></p>
+      </section>
+
+      <section class="analysis" aria-label="Heuristic visual similarity">
+        <div class="summary">
+          <h2>Visual similarity</h2>
+          <strong id="score"></strong>
+        </div>
+        <div id="metrics"></div>
+        <div class="alignment">
+          <h2>Scene check</h2>
+          <strong id="alignment"></strong>
+        </div>
+      </section>
+      <details id="details">
+        <summary>Map &amp; HUD estimates <svg aria-hidden="true"><use href="#down"/></svg></summary>
+        <div id="readouts"></div>
+        <section id="breakdown" hidden></section>
+        <ul id="legend" aria-label="Map legend">
+          <li>POV player</li>
+          <li>Teammate</li>
+          <li>Possible enemy</li>
+        </ul>
+        <p>Estimates use half a second of earlier footage. The portrait bar indicates how many players are alive. Markers can overlap or be obscured.</p>
+      </details>
+      <p class="note">Similarity measures visual resemblance. A close match doesn’t establish the same situation or the best action.</p>
+    </article>
+  </main>
+
+  <dialog id="queue" aria-labelledby="queue-name">
+    <div class="row"><h2 id="queue-name">Review queue</h2>
+      <form method="dialog"><button class="icon" aria-label="Close queue"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+    </div>
+    <div id="playlist"></div>
+  </dialog>
+
+  <dialog id="help" aria-labelledby="help-name">
+    <div class="row"><h2 id="help-name">Keyboard shortcuts</h2>
+      <form method="dialog"><button class="icon" aria-label="Close help"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+    </div>
+    <dl>
+      <dt>Play or pause</dt><dd><kbd>Space</kbd></dd>
+      <dt>Previous or next pair</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd>
+      <dt>Replay both</dt><dd><kbd>R</kbd></dd>
+      <dt>Go to comparison moment</dt><dd><kbd>M</kbd></dd>
+      <dt>Loop clips</dt><dd><kbd>L</kbd></dd>
+      <dt>Fullscreen</dt><dd><kbd>F</kbd></dd>
+      <dt>Review queue</dt><dd><kbd>Q</kbd></dd>
+    </dl>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,28 @@
+#activity,#notebook{color:var(--light);font-size:14px}
+.workerLine{color:var(--dim);padding-bottom:10px}
+#workerStage{margin-left:10px;color:var(--light)}
+:is(#activity,#notebook) summary{display:list-item;cursor:pointer;font-weight:650;padding:12px 0}
+:is(#activity,#notebook) summary::marker{color:var(--lime)}
+:is(#activity,#notebook) summary span,#activity small,#notebook small{font-size:13px;color:var(--dim);font-weight:400;line-height:1.5}
+:is(#activity,#notebook) summary span,#disk{margin-left:12px}
+#activity .metrics,.columns{display:grid;gap:16px;padding:12px 0 20px}
+#activity .metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.metrics>div{background:var(--panel);border:1px solid var(--line);padding:16px;border-radius:12px}
+.metrics strong{display:block;font-size:clamp(20px,2.3vw,32px);letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin:5px 0}
+.metrics>div:first-child strong,.reviewRow>span:last-child{color:var(--lime)}
+.metrics>div:last-child strong{color:var(--lilac)}
+.metrics progress{accent-color:var(--lime);height:7px;display:block;width:100%;margin-top:10px}
+.columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:4%}
+.columns h2{font-size:17px;margin-bottom:6px}
+.activityRow,.reviewRow{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:10px 0;border-bottom:1px solid var(--line);border-radius:0}
+.activityRow small,.reviewRow small,#noteList small{display:block}
+.reviewRow span:first-child{flex:1}
+.reviewRow:hover{background:var(--panel)}
+.activityRow button{height:32px;font-size:13px}
+#reviews{margin-bottom:10px}
+#noteForm select,#noteText{font:inherit;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;color:inherit;margin-bottom:10px}
+#noteText{resize:vertical}
+#noteForm .primary{min-width:100px;padding:10px;margin-right:10px}
+#noteList{overflow:auto;max-height:230px;overflow-wrap:anywhere;white-space:pre-wrap}
+#noteList>div{margin-bottom:14px}
+@media(max-width:850px){#activity .metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.columns{grid-template-columns:1fr;gap:20px}.metrics>div{padding:10px}#liveSummary{display:block}}

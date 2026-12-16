@@ -1,0 +1,120 @@
+{
+  "santiago5": {
+    "Haven": {
+      "attack": ["Phoenix","Astra","Yoru","Fade","Chamber"],
+      "defense": ["Yoru","Sova","Omen","Cypher","Neon"],
+      "first_half_attack": "G2",
+      "first_half_defense": "BBL",
+      "source_url": "https://www.vlr.gg/626548/g2-esports-vs-bbl-esports-valorant-masters-santiago-2026-lr2"
+    },
+    "Breeze": {
+      "attack": ["Sova","Yoru","Astra","Neon","Viper"],
+      "defense": ["Jett","Viper","Cypher","Yoru","Sova"],
+      "first_half_attack": "G2",
+      "first_half_defense": "BBL",
+      "source_url": "https://www.vlr.gg/626548/g2-esports-vs-bbl-esports-valorant-masters-santiago-2026-lr2"
+    },
+    "Corrode": {
+      "attack": ["Omen","Fade","Viper","Chamber","Neon"],
+      "defense": ["Fade","Omen","Viper","Waylay","Vyse"],
+      "first_half_attack": "AG",
+      "first_half_defense": "PRX",
+      "source_url": "https://www.vlr.gg/626547/paper-rex-vs-all-gamers-valorant-masters-santiago-2026-lr2"
+    },
+    "Pearl": {
+      "attack": ["Yoru","Vyse","Sova","Neon","Astra"],
+      "defense": ["Yoru","Fade","Killjoy","Astra","Neon"],
+      "first_half_attack": "PRX",
+      "first_half_defense": "AG",
+      "source_url": "https://www.vlr.gg/626547/paper-rex-vs-all-gamers-valorant-masters-santiago-2026-lr2"
+    },
+    "Split": {
+      "attack": ["Yoru","Raze","Fade","Viper","Omen"],
+      "defense": ["Skye","Raze","Viper","Waylay","Omen"],
+      "first_half_attack": "PRX",
+      "first_half_defense": "AG",
+      "source_url": "https://www.vlr.gg/626547/paper-rex-vs-all-gamers-valorant-masters-santiago-2026-lr2"
+    }
+  },
+  "santiago4": {
+    "Corrode": {
+      "attack": ["Neon","Viper","Yoru","Omen","Fade"],
+      "defense": ["Viper","Skye","Iso","Astra","Waylay"],
+      "first_half_attack": "NS",
+      "first_half_defense": "G2",
+      "source_url": "https://www.vlr.gg/626541/nongshim-redforce-vs-g2-esports-valorant-masters-santiago-2026-ubsf"
+    },
+    "Split": {
+      "attack": ["Viper","Astra","Fade","Waylay","Neon"],
+      "defense": ["Fade","Neon","Yoru","Viper","Omen"],
+      "first_half_attack": "G2",
+      "first_half_defense": "NS",
+      "source_url": "https://www.vlr.gg/626541/nongshim-redforce-vs-g2-esports-valorant-masters-santiago-2026-ubsf"
+    },
+    "Abyss": {
+      "attack": ["Waylay","Sova","Astra","Harbor","Neon"],
+      "defense": ["Waylay","Sova","Omen","Astra","Yoru"],
+      "first_half_attack": "G2",
+      "first_half_defense": "NS",
+      "source_url": "https://www.vlr.gg/626541/nongshim-redforce-vs-g2-esports-valorant-masters-santiago-2026-ubsf"
+    },
+    "Pearl": {
+      "attack": ["Astra","Waylay","Killjoy","Sova","Tejo"],
+      "defense": ["Yoru","Astra","Vyse","Phoenix","Sova"],
+      "first_half_attack": "NRG",
+      "first_half_defense": "PRX",
+      "source_url": "https://www.vlr.gg/626542/paper-rex-vs-nrg-valorant-masters-santiago-2026-ubsf"
+    },
+    "Bind": {
+      "attack": ["Viper","Yoru","Brimstone","Fade","Raze"],
+      "defense": ["Skye","Brimstone","Gekko","Raze","Harbor"],
+      "first_half_attack": "NRG",
+      "first_half_defense": "PRX",
+      "source_url": "https://www.vlr.gg/626542/paper-rex-vs-nrg-valorant-masters-santiago-2026-ubsf"
+    }
+  },
+  "santiago3": {
+    "Haven": {
+      "attack": ["Sova","Viper","Omen","Neon","Killjoy"],
+      "defense": ["Yoru","Cypher","Omen","Neon","Sova"],
+      "first_half_attack": "FUR",
+      "first_half_defense": "BBL",
+      "source_url": "https://www.vlr.gg/626546/furia-vs-bbl-esports-valorant-masters-santiago-2026-lr1"
+    },
+    "Breeze": {
+      "attack": ["Jett","Sova","Viper","Cypher","Yoru"],
+      "defense": ["Sova","Neon","Yoru","Viper","Omen"],
+      "first_half_attack": "BBL",
+      "first_half_defense": "FUR",
+      "source_url": "https://www.vlr.gg/626546/furia-vs-bbl-esports-valorant-masters-santiago-2026-lr1"
+    },
+    "Abyss": {
+      "attack": ["Sova","Astra","Waylay","Omen","Tejo"],
+      "defense": ["Omen","Cypher","Sova","Waylay","Yoru"],
+      "first_half_attack": "FUR",
+      "first_half_defense": "BBL",
+      "source_url": "https://www.vlr.gg/626546/furia-vs-bbl-esports-valorant-masters-santiago-2026-lr1"
+    },
+    "Pearl": {
+      "attack": ["Yoru","Fade","Neon","Cypher","Astra"],
+      "defense": ["Fade","Killjoy","Yoru","Astra","Waylay"],
+      "first_half_attack": "M8",
+      "first_half_defense": "AG",
+      "source_url": "https://www.vlr.gg/626545/gentle-mates-vs-all-gamers-valorant-masters-santiago-2026-lr1"
+    },
+    "Split": {
+      "attack": ["Yoru","Fade","Astra","Viper","Raze"],
+      "defense": ["Omen","Raze","Viper","Skye","Waylay"],
+      "first_half_attack": "M8",
+      "first_half_defense": "AG",
+      "source_url": "https://www.vlr.gg/626545/gentle-mates-vs-all-gamers-valorant-masters-santiago-2026-lr1"
+    },
+    "Bind": {
+      "attack": ["Yoru","Viper","Waylay","Fade","Astra"],
+      "defense": ["Raze","Brimstone","Yoru","Viper","Fade"],
+      "first_half_attack": "M8",
+      "first_half_defense": "AG",
+      "source_url": "https://www.vlr.gg/626545/gentle-mates-vs-all-gamers-valorant-masters-santiago-2026-lr1"
+    }
+  }
+}

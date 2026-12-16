@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Roundview · Clip review</title>
+<link rel="icon" href="data:,">
+<style>/*style.css*/</style>
+</head>
+<body>
+<header><div class="wrap line">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13V3h10M20 3h10v10m0 6v10H20m-8 0H2V19"/><path fill="currentColor" stroke="none" d="M12 9v14l11-7z"/></svg>Roundview</div>
+  <span class="lock"><span class="dot"></span> Offline · On this device</span>
+</div></header>
+<main class="wrap">
+  <div class="heading line">
+    <div><div class="eyebrow" id="source"></div><h1 id="title">Clip review</h1></div>
+    <button class="primary" id="choose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-6 6 6-6 6 6M3 15v6h18v-6"/></svg>Open your clip</button>
+    <input type="file" hidden id="file" accept="video/mp4,video/webm,video/quicktime,.m4v">
+  </div>
+  <section id="setup" hidden>
+    <div id="inputs">
+      <label>Agent<select id="agent"></select></label>
+      <label>Side<select id="side"><option value="">Choose side</option><option value="attack">Attack</option><option value="defense">Defense</option></select></label>
+      <label>Start (sec)<input id="start" type="number" min="0" step=".1" value="0"></label>
+      <label>End (sec)<input id="end" type="number" min="0" step=".1"></label>
+      <button id="analyze" class="primary">Analyze clip</button>
+    </div>
+    <p>Pick up to 90 seconds of one live round from your own POV. Use a 16:9 recording with the standard HUD. Exclude buy time, cuts and spectating.</p>
+    <progress id="progress" hidden max="1"></progress>
+  </section>
+  <div id="message" role="status" hidden></div>
+  <div id="library" class="line"><span>Pro examples</span><div id="examples"></div></div>
+  <section class="board">
+    <div class="grid">
+      <video id="player" controls playsinline muted preload="auto" aria-label="Clip player"></video>
+      <aside>
+        <div class="eyebrow">Attack win chance</div>
+        <div id="chance">—</div>
+        <div class="meter"><div id="fill"></div></div>
+        <div class="line sides"><span>Attack <b id="attack">—</b></span><span>Defense <b id="defense">—</b></span></div>
+        <div class="pov"><strong id="actor">Waiting for HUD</strong><span id="phase"></span></div>
+        <dl><dt>Alive · ATK / DEF</dt><dd id="alive">—</dd><dt>Health / armor</dt><dd id="hp">—</dd></dl>
+        <div id="slots"></div>
+      </aside>
+    </div>
+    <div class="timeline">
+      <div class="line"><h2>Attack win chance</h2><span id="time"></span></div>
+      <div class="plot">
+        <div class="axis"><span>100%</span><span>50%</span><span>0%</span></div>
+        <div class="track">
+          <svg id="chart" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div id="cursor"></div><input id="scrub" type="range" step="0.01" min="0" value="0" aria-label="Seek in analysis">
+        </div>
+      </div>
+      <div class="line"><small id="range"></small><small id="coverage"></small></div>
+    </div>
+  </section>
+  <div class="bottom">
+    <section><div class="line"><h2>Observed changes</h2><small>Click to replay</small></div><div id="events"></div></section>
+    <section class="guide">
+      <h2>Reading the estimate</h2>
+      <p id="explain"></p>
+      <p>Gaps mean the HUD could not be confirmed. Events are visual estimates. The prediction can stay flat after a play and cannot tell you whether it was a mistake.</p>
+      <p id="model"></p>
+    </section>
+  </div>
+  <footer>Drop a clip anywhere · H.264 MP4 recommended · Nothing is sent or saved</footer>
+</main>
+<div id="drop" hidden>Drop a clip to review</div>
+<script>const DATA=/*payload*/;</script>
+<script>/*reader.js*/</script>
+<script>/*app.js*/</script>
+</body></html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roundview Live · SEN vs G2</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="/live.css"><script defer src="/live.js"></script></head>
+<body>
+<header><div class="wrap line"><strong class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13V3h10M20 3h10v10m0 6v10H20m-8 0H2V19"/><path fill="currentColor" stroke="none" d="M12 9v14l11-7z"/></svg>Roundview</strong><span id="status">Connecting</span></div></header>
+<main class="wrap">
+<div class="line heading"><div><div class="tag">Red Bull Home Ground · World Final 2026</div><h1>SEN vs G2</h1></div><div class="buttons"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=BoxO-giXsSg">YouTube ↗</a><button id="go">Go live</button></div></div>
+<section class="board">
+<div class="grid">
+<div class="screen"><video id="player" controls autoplay muted playsinline></video><div id="overlay">Connecting to broadcast…</div></div>
+<aside><div class="tag">Attack win chance</div><div id="chance">—</div>
+<div id="meter"><div id="fill"></div></div>
+<div class="line sides"><b id="attack">Attack —</b><b id="defense">Defense —</b></div>
+<div class="line camera"><strong id="actor">Waiting for POV</strong><span id="clock"></span></div>
+<dl><dt>Score · left / right</dt><dd id="score"></dd><dt>Alive · ATK / DEF</dt><dd id="alive"></dd><dt>Health / armor</dt><dd id="hp"></dd></dl>
+<div id="slots"></div><p id="why"></p>
+</aside></div>
+<div class="trend"><div class="line"><h2>Attack win chance</h2><span class="muted" id="window"></span></div>
+<div class="plot"><div class="axis"><span>100%</span><span>50%</span><span>0%</span></div><canvas id="chart"></canvas></div></div>
+</section>
+<div class="lower"><section><h2>Recent events</h2><div id="events"></div></section>
+<section><h2>Live analysis</h2><p id="info">Waiting for the broadcast reader.</p>
+<p>Attack and defense add to 100%. The observer changes players, so the available evidence changes too. Gaps indicate an unconfirmed HUD. No hidden enemy positions are used.</p>
+<p>Playback is delayed for processing. Use the speaker control for audio. Go live returns to the latest analyzed footage and retries audio in video-only mode.</p></section></div>
+</main></body></html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roundview · My recordings</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/live.css">
+<style>
+select,.quiet,#chapters button{border:1px solid var(--line);background:var(--panel);font:inherit;color:inherit;padding:8px 12px;border-radius:8px}
+button:hover,select:hover{filter:brightness(1.18)}
+#chapters{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 16px}
+#chapters button{font-size:13px;font-weight:600}
+#chapters button.active{border-color:var(--lime);color:var(--lime)}
+#chapters time{margin-left:10px;color:var(--dim);font:12px monospace}
+#events{display:grid;max-height:360px;overflow:auto}
+#events button{display:flex;gap:8px;text-align:left;color:inherit;border-radius:0;background:transparent;border-top:1px solid var(--line);padding:11px 4px}
+#events button:hover{background:var(--panel)}#events time{width:50px}
+#events small{margin-left:auto;font-weight:400}
+#chart{cursor:pointer;height:90px}
+.buttons{flex-wrap:wrap}#why{min-height:44px}
+#status{text-align:right}.lower{margin-bottom:52px}
+@media(max-width:850px){.buttons{margin:0}#chapters time{display:none}.lower{gap:20px}}
+</style><script defer src="/session.js"></script></head>
+<body>
+<header><div class="wrap line"><strong class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13V3h10M20 3h10v10M2 19v10h10m8 0h10V19"/><path fill="currentColor" stroke="none" d="M12 9v14l11-7z"/></svg>Roundview</strong><span id="status">Local recordings</span></div></header>
+<main class="wrap">
+<div class="line heading"><div><div class="tag" id="source">MY RECORDINGS</div><h1 id="title">Loading footage…</h1></div>
+<div class="buttons"><select id="pick" aria-label="Recording"></select><button class="quiet" id="prev" aria-label="Previous recording">←</button><button id="next">Next →</button></div></div>
+<nav id="chapters" aria-label="Jump to round"></nav>
+<section class="board"><div class="grid">
+<div class="screen"><video id="player" controls playsinline muted preload="metadata"></video><div id="overlay" hidden></div></div>
+<aside><div class="tag">Your team's round win chance</div><div id="chance">—</div>
+<div id="meter"><div id="fill"></div></div>
+<div class="line sides"><b id="attack">Your team —</b><b id="defense">Opponents —</b></div>
+<div class="line camera"><strong id="actor"></strong><span id="clock"></span></div>
+<dl><dt>Score · us / them</dt><dd id="score"></dd><dt>Alive · us / them</dt><dd id="alive"></dd><dt>Health / armor</dt><dd id="hp"></dd></dl>
+<div id="slots"></div><p id="why"></p></aside></div>
+<div class="trend"><div class="line"><h2>Your team · win chance</h2><span class="muted" id="range"></span></div>
+<div class="plot"><div class="axis"><span>100%</span><span>50%</span><span>0%</span></div><canvas id="chart" aria-label="Probability across the recording. Click to seek."></canvas></div></div></section>
+<div class="lower"><section><h2>Detected changes</h2><div id="events"></div></section>
+<section><h2 id="model">Local analysis</h2><p id="coverage"></p>
+<p>The chart follows your team through side swaps. A gap means the reader could not confirm your own live HUD. Click the chart, a round or an event to seek.</p>
+<p>Estimates come from tournament play. They have no measured accuracy for these games. Ability labels are inferred from HUD changes. A change in the number alive does not identify who got the kill.</p>
+</section></div>
+</main></body></html>

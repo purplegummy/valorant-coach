@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roundview · Round win chance</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/wins.css"><script defer src="/actions.js"></script>
+<link rel="stylesheet" href="/activity.css"><script defer src="/activity.js"></script></head>
+<body class="pov">
+<header class="masthead"><div class="wrap row">
+<div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 14V4h11M19 28h11V18M2 20v8h8M22 4h8v8"/><path d="M12 9v14l11-7Z" stroke="none" fill="currentColor"/></svg>Roundview</div>
+<span class="section">Round win chance</span>
+<nav class="row"><select id="checkpoint" aria-label="Training checkpoint"></select><select id="model" aria-label="Probability model"><option value="xgboost">XGBoost</option><option value="basic">XGBoost · Basic</option><option value="logistic">Logistic regression</option></select></nav></div></header>
+<main class="wrap">
+<details id="activity" hidden>
+<summary>Activity <span id="liveSummary"></span></summary>
+<div class="metrics" id="metrics"></div>
+<div class="workerLine">Training worker <span id="workerStage" aria-live="polite">Checking…</span></div>
+<div class="columns">
+<section><h2>Broadcasts <small id="disk"></small></h2><div id="downloads"></div></section>
+<section><h2>Checkpoint reviews</h2><div id="reviews"></div>
+<small>Full XGBoost · Broadcast holdout Brier score · Lower is better. Each checkpoint can cover different rounds.</small></section>
+</div>
+</details>
+<details id="notebook" hidden>
+<summary>VOD notes <span id="noteCount"></span></summary>
+<div class="columns">
+<form id="noteForm">
+<select id="noteVod" aria-label="Choose a broadcast"></select>
+<textarea id="noteText" required maxlength="2000" rows="3" placeholder="What did you notice?" aria-label="Note"></textarea>
+<div class="row"><button class="primary" type="submit">Save note</button><small id="noteState" role="status"></small></div>
+</form>
+<div id="noteList"></div>
+</div></details>
+<details id="pipeline" hidden>
+<summary><span id="pipelineStage" aria-live="polite"></span><span id="pipelineTime"></span></summary>
+<p id="pipelineError" hidden></p>
+<dl id="pipelineSources"></dl>
+</details>
+<p id="notice" role="status">Reading local predictions…</p>
+<article id="board" hidden>
+<div class="heading row"><div><div id="event" class="tags"></div><h1 id="title"></h1></div>
+<div class="row navigation"><select id="round" aria-label="Choose a round"></select>
+<button id="back" class="outline" aria-label="Previous round">←</button><button id="forward" class="primary">Next →</button></div></div>
+<section class="deck">
+<div class="stage"><div class="frame-slot"><div id="viewer">
+<div id="grip" hidden>⠿ &nbsp; Drag to move</div>
+<video id="replay" muted playsinline controls preload="auto" aria-label="Original tournament excerpt"></video>
+<div class="bar" id="bar" hidden>
+<button id="play" aria-label="Play" title="Play or pause">▶</button>
+<input id="timeline" aria-label="Video position" type="range" min="0" step="0.01" value="0">
+<span id="elapsed"></span>
+<button id="float" title="Float video" aria-label="Float video" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="11" y="11" width="8" height="6" fill="currentColor"/></svg></button>
+<button id="expand" title="Fullscreen (F)" aria-label="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></button>
+</div></div></div>
+<aside><div class="estimate">
+<div class="eyebrow" id="chanceTitle">Attack win chance</div><div id="chance">—</div>
+<div class="split unknown"><div id="fill"></div></div>
+<div id="perspective" role="group" aria-label="Choose which side to chart">
+<button id="attack" aria-pressed="true">Attack <span id="attackPct">—</span></button>
+<button id="defense" aria-pressed="false">Defense <span id="defensePct">—</span></button>
+</div>
+<div id="alive" aria-label="Players alive"></div></div>
+<div class="camera"><div class="eyebrow">On camera</div><div id="actor"></div>
+<dl><dt>Health</dt><dd id="hp"></dd><dt>Round HUD</dt><dd id="phase"></dd></dl>
+<div id="skills" aria-label="On-camera ability indicators"></div></div><p id="status"></p></aside></div>
+<div class="trend"><div class="row"><h2 id="chartTitle">Attack win chance</h2><span id="time"></span></div>
+<div class="plot"><div class="axis"><span>100%</span><span>50%</span><span>0%</span></div>
+<svg id="chart" viewBox="0 0 1000 108" preserveAspectRatio="none" aria-labelledby="chartTitle"></svg>
+<input type="range" id="scrub" value="0" min="0" step="0.01" aria-label="Seek in replay"></div>
+<div id="ticks"></div></div>
+</section>
+<details id="inspector"><summary>Frame data <span id="sampleTime"></span></summary>
+<p>Pause or scrub to inspect a sample. The raw model inputs and saved predictions follow the player on camera. The chart uses the selected side throughout. Coordinates use the normalized minimap. A null value means unknown. Tracking estimates fill short gaps and stay separate from observed markers. Indicators show a lit or unlit bar for special abilities.</p>
+<div class="dataGrid"><div><h2>Visual observations</h2><pre id="observed"></pre></div>
+<div><h2>Model inputs</h2><pre id="features"></pre></div></div>
+<button id="download" class="outline">Save clip data as JSON</button>
+</details>
+<section class="audit"><div><h2>Observed events</h2><div id="events"></div></div>
+<div><h2 id="changesTitle">Changes in attack win chance</h2><div id="changes"></div>
+<details id="quality"><summary id="qualityTitle"></summary><p>These estimates moved as inputs became readable or unavailable. The change could be a tracking artifact.</p><div id="technical"></div></details>
+</div></section>
+<div class="explain"><p id="training"></p><p id="povMetrics"></p>
+<p>Choose Attack or Defense to follow the same side across camera changes. The other chance is its complement. Each camera shows different information, so comparisons stop at a switch. Gaps mark unsupported frames. Amber shading shows a last-attacker elimination with the spike still planted.</p>
+<p id="sourceContext">These event excerpts exclude their own broadcast from fitting. Brier scores use the original evaluation windows. Enemy coordinates from spectator overlays are excluded from the inputs.</p>
+<p>Changes show the largest shifts in model contributions. Arrows indicate the direction of each contribution. A change of 1 pp means one percentage point. Positions use normalized map units and movement coverage uses milliseconds. Event labels are separate visual estimates and do not establish cause. A firing burst alone cannot confirm a fight.</p></div>
+</article></main></body></html>
